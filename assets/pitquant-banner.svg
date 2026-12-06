@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PitQuant — Point-in-Time Quant Engineering Lab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="orangeArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF6A3D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6A3D" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="blueArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Left brand block -->
+  <g transform="translate(64, 58)">
+    <rect x="0" y="0" width="212" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <circle cx="18" cy="15" r="5" fill="#FF6A3D"/>
+    <text x="32" y="20" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">POINT-IN-TIME AUDIT</text>
+
+    <text x="0" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="58" font-weight="900" letter-spacing="-1.5">PitQuant</text>
+
+    <text x="0" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="21" font-weight="500">开源量化策略照妖镜 · 严格 PIT 回测审计与金融级可视化</text>
+    <text x="0" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5">Reproducing viral strategies under real delistings, T+1 fills &amp; slippage.</text>
+
+    <!-- Bottom pills -->
+    <g transform="translate(0, 194)">
+      <rect x="0" y="0" width="148" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="74" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Zero Alpha Leak</text>
+
+      <rect x="160" y="0" width="168" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="244" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">100% Real Backtest</text>
+
+      <rect x="340" y="0" width="152" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="416" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">ECharts SSR SVG</text>
+    </g>
+  </g>
+
+  <!-- Right dual-curve mini institutional card -->
+  <g transform="translate(740, 44)">
+    <rect x="0" y="0" width="398" height="232" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="22" y="30" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">NON-PIT ILLUSION vs STRICT PIT REALITY</text>
+    <line x1="22" y1="42" x2="376" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Baseline 1.0x -->
+    <line x1="56" y1="184" x2="372" y2="184" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="20" y="188" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">1.0x</text>
+
+    <!-- Non-PIT orange soaring curve -->
+    <path d="M 56 182 C 102 164, 140 144, 182 122 C 228 98, 268 82, 314 64 L 352 54 L 352 184 L 56 184 Z" fill="url(#orangeArea)"/>
+    <path d="M 56 182 C 102 164, 140 144, 182 122 C 228 98, 268 82, 314 64 L 352 54" fill="none" stroke="#FF6A3D" stroke-width="3.2" stroke-dasharray="6 4" stroke-linecap="round"/>
+    <circle cx="352" cy="54" r="4.5" fill="#FF6A3D"/>
+    <text x="272" y="60" fill="#FF8A65" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">Non-PIT</text>
+
+    <!-- Strict PIT blue reality curve -->
+    <path d="M 56 182 C 102 176, 140 188, 182 170 C 228 156, 268 176, 314 162 L 352 156 L 352 184 L 56 184 Z" fill="url(#blueArea)"/>
+    <path d="M 56 182 C 102 176, 140 188, 182 170 C 228 156, 268 176, 314 162 L 352 156" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="352" cy="156" r="4.5" fill="#38BDF8"/>
+    <text x="272" y="148" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">Strict PIT</text>
+
+    <!-- Bottom caption -->
+    <text x="22" y="214" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">Same strategy · Added delistings + T+1 open + 10bps</text>
+  </g>
+</svg>
