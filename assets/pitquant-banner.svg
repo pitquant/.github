@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PitQuant — Point-in-Time Quant Engineering Lab">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="PitQuant — Point-in-Time Quant Engineering &amp; Programmatic Research Lab">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="0%" stop-color="#080D18"/>
       <stop offset="100%" stop-color="#111C33"/>
     </linearGradient>
     <linearGradient id="orangeArea" x1="0" y1="0" x2="0" y2="1">
@@ -15,32 +15,51 @@
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
     </pattern>
+    <mask id="miniPqCut">
+      <rect x="0" y="0" width="64" height="64" fill="#FFFFFF"/>
+      <path d="M 37 33 L 52 48" stroke="#000000" stroke-width="10" stroke-linecap="butt"/>
+    </mask>
   </defs>
 
   <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" opacity="0.5"/>
 
   <!-- Left brand block -->
-  <g transform="translate(64, 58)">
-    <rect x="0" y="0" width="212" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-    <circle cx="18" cy="15" r="5" fill="#FF6A3D"/>
-    <text x="32" y="20" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">POINT-IN-TIME AUDIT</text>
+  <g transform="translate(64, 54)">
+    <!-- Mini PQ Emblem + Badge -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="246" height="30" rx="15" fill="#131E34" stroke="#283A5C" stroke-width="1"/>
+      <circle cx="18" cy="15" r="5" fill="#FF5E2B"/>
+      <text x="32" y="19.5" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">POINT-IN-TIME QUANT LAB</text>
+    </g>
 
-    <text x="0" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="58" font-weight="900" letter-spacing="-1.5">PitQuant</text>
+    <!-- PQ Icon + Wordmark -->
+    <g transform="translate(0, 48)">
+      <g transform="translate(0, 2)">
+        <rect width="58" height="58" rx="14" fill="#060911" stroke="#25344E" stroke-width="1.2"/>
+        <g transform="scale(0.90625)" mask="url(#miniPqCut)">
+          <circle cx="32.5" cy="28.5" r="15.5" fill="none" stroke="#F8FAFC" stroke-width="5.8"/>
+          <path d="M 14.1 28.5 L 19.9 28.5 L 19.9 50.5 A 1.4 1.4 0 0 1 18.5 51.9 L 15.5 51.9 A 1.4 1.4 0 0 1 14.1 50.5 Z" fill="#F8FAFC"/>
+        </g>
+        <path d="M 34.4 30.8 L 45.2 41.6" stroke="#FF5E2B" stroke-width="5.3" stroke-linecap="round"/>
+        <circle cx="29.45" cy="25.8" r="2.9" fill="#38BDF8"/>
+      </g>
+      <text x="76" y="51" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">PitQuant</text>
+    </g>
 
-    <text x="0" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="21" font-weight="500">开源量化策略照妖镜 · 严格 PIT 回测审计与金融级可视化</text>
-    <text x="0" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5">Reproducing viral strategies under real delistings, T+1 fills &amp; slippage.</text>
+    <text x="0" y="144" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="19.5" font-weight="500">Strict Point-in-Time Quant Engineering &amp; Programmatic Media Tools</text>
+    <text x="0" y="172" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">Delisting-aware backtest audits · ECharts SSR SVG · Headless Code-as-Video</text>
 
     <!-- Bottom pills -->
-    <g transform="translate(0, 194)">
-      <rect x="0" y="0" width="148" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
-      <text x="74" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Zero Alpha Leak</text>
+    <g transform="translate(0, 198)">
+      <rect x="0" y="0" width="152" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="76" y="20.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Strict PIT Audit</text>
 
-      <rect x="160" y="0" width="168" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
-      <text x="244" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">100% Real Backtest</text>
+      <rect x="164" y="0" width="156" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="242" y="20.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">ECharts SSR SVG</text>
 
-      <rect x="340" y="0" width="152" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
-      <text x="416" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">ECharts SSR SVG</text>
+      <rect x="332" y="0" width="168" height="32" rx="8" fill="#0F172A" stroke="#334155"/>
+      <text x="416" y="20.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Code-as-Video CDP</text>
     </g>
   </g>
 
